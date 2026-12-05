@@ -35,5 +35,6 @@ nav_order: 2
 
 ### Conferences
 
+- IEEE International Conference on Acoustics, Speech and Signal Processing (IEEE ICASSP)
 - IEEE Sensor Array and Multichannel Signal Processing Workshop (IEEE SAM)
 - IEEE International Conference on Advanced Networks and Telecommunications Systems (IEEE ANTS)
